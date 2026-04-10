@@ -1,0 +1,10 @@
+---
+- hosts: all
+  vars:
+    files: "/etc/passwd"
+    dir: "/tmp"
+  tasks:
+    - name: copie d'un fichier
+      copy:
+        src: hostname
+        dest: /tmp
